@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Level 101 Hair Studio — Salon / Hairdresser in Dallas</title>
+<meta name="description" content="A cut that actually suits you. Precision cutting, colour and styling.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Level 101 Hair Studio">
+<meta property="og:description" content="Precision cutting, colour and styling.">
+<meta property="og:type" content="website">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --p:#5b2a4e; --pd:#3f1c36; --bg:#fdf5fa; --ac:#b56c95;
+    --ink:#14181d; --muted:#5d6672; --line:rgba(20,24,29,.10);
+    --radius:14px; --shadow:0 10px 30px rgba(20,24,29,.08);
+  }
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+        color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+  img,svg{max-width:100%}
+  h1,h2,h3{line-height:1.2;margin:0;letter-spacing:-.02em}
+  .wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+  .ribbon{background:linear-gradient(90deg,#fde68a,#fcd34d);color:#4a3400;font-size:.79rem;
+           text-align:center;padding:8px 14px;letter-spacing:.02em;font-weight:500}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);
+          backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.06rem;letter-spacing:-.02em}
+  .brand .mark{width:32px;height:32px;border-radius:9px;background:var(--p);color:#fff;
+                display:grid;place-items:center;font-size:.85rem;font-weight:800}
+  .links{display:flex;gap:26px;font-size:.93rem;color:var(--muted)}
+  .links a{text-decoration:none;color:inherit;transition:color .15s}
+  .links a:hover{color:var(--p)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--p);color:#fff;font-weight:600;
+        font-size:.94rem;padding:12px 22px;border-radius:10px;text-decoration:none;
+        box-shadow:0 6px 18px rgba(0,0,0,.12);transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+  .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);box-shadow:none}
+  .hero{background:linear-gradient(160deg,var(--p) 0%,var(--pd) 100%);color:#fff;
+         padding:clamp(56px,9vw,104px) 0 clamp(64px,10vw,116px);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;inset:auto -12% -46% 42%;height:78%;
+                background:radial-gradient(closest-side,rgba(255,255,255,.16),transparent 72%);pointer-events:none}
+  .hero .wrap{position:relative;z-index:1;display:grid;gap:44px;grid-template-columns:1.15fr .85fr;align-items:center}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.09em;
+            text-transform:uppercase;opacity:.85;margin-bottom:18px}
+  .eyebrow::before{content:"";width:22px;height:1.5px;background:var(--ac)}
+  .hero h1{font-size:clamp(2.05rem,4.6vw,3.35rem);margin-bottom:18px}
+  .hero p{font-size:clamp(1rem,1.5vw,1.13rem);opacity:.9;max-width:47ch;margin:0 0 32px}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+  .trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap;font-size:.86rem;opacity:.86}
+  .trust div{display:flex;align-items:center;gap:9px}
+  .trust svg{width:18px;height:18px;color:var(--ac);flex:none}
+  .hero-card{background:rgba(255,255,255,.97);color:var(--ink);border-radius:var(--radius);
+              padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+  .hero-card h3{font-size:1rem;margin-bottom:16px;color:var(--p)}
+  .hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+  .hero-card li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;
+                 border-bottom:1px solid var(--line)}
+  .hero-card li:last-child{border-bottom:0}
+  .hero-card .k{color:var(--muted);flex:none}
+  section{padding:clamp(56px,8vw,92px) 0}
+  .sec-head{max-width:60ch;margin-bottom:44px}
+  .sec-head .tag{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--p);
+                  font-weight:700;margin-bottom:10px;display:block}
+  .sec-head h2{font-size:clamp(1.55rem,2.7vw,2.1rem);margin-bottom:14px}
+  .sec-head p{color:var(--muted);margin:0}
+  .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;
+         box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(20,24,29,.12)}
+  .ico{width:44px;height:44px;border-radius:11px;background:color-mix(in srgb,var(--p) 10%,#fff);
+        color:var(--p);display:grid;place-items:center;margin-bottom:18px}
+  .ico svg{width:22px;height:22px}
+  .card h3{font-size:1.04rem;margin-bottom:8px}
+  .card p{margin:0;color:var(--muted);font-size:.94rem}
+  .split{display:grid;gap:56px;grid-template-columns:1fr 1fr;align-items:start}
+  .about p{color:#3d4650;margin:0 0 16px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;
+          padding-top:28px;border-top:1px solid var(--line)}
+  .stat b{display:block;font-size:1.35rem;color:var(--p);letter-spacing:-.02em}
+  .stat span{font-size:.82rem;color:var(--muted)}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;
+          box-shadow:var(--shadow)}
+  .panel h3{font-size:1.05rem;margin-bottom:18px}
+  ul.contact{list-style:none;margin:0;padding:0;font-size:.94rem}
+  ul.contact li{display:flex;justify-content:space-between;gap:18px;padding:13px 0;
+                 border-bottom:1px solid var(--line)}
+  ul.contact li:last-child{border-bottom:0}
+  ul.contact .k{color:var(--muted);flex:none}
+  ul.contact a{color:var(--p);text-decoration:none;font-weight:500}
+  ul.contact a:hover{text-decoration:underline}
+  table.hours{width:100%;border-collapse:collapse;font-size:.93rem;margin-top:6px}
+  table.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+  table.hours td:first-child{color:var(--muted);text-transform:capitalize;width:46%}
+  table.hours tr:last-child td{border-bottom:0}
+  .cta-band{background:linear-gradient(135deg,var(--p),var(--pd));color:#fff;text-align:center}
+  .cta-band h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:14px}
+  .cta-band p{opacity:.9;margin:0 auto 30px;max-width:52ch}
+  .cta-band .btn{background:#fff;color:var(--p);box-shadow:0 10px 26px rgba(0,0,0,.22)}
+  .qgrid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;
+          font-size:.94rem;color:#3d4650}
+  .quote b{display:block;margin-top:14px;font-size:.86rem;color:var(--p)}
+  footer{background:#0d1117;color:#9aa4b0;font-size:.86rem;padding:44px 0 34px}
+  footer .fgrid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;
+                 padding-bottom:26px;margin-bottom:22px;border-bottom:1px solid rgba(255,255,255,.09)}
+  footer a{color:#c9d2dc;text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .fine{opacity:.62;font-size:.79rem;line-height:1.7}
+  @media(max-width:900px){
+    .hero .wrap{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr;gap:36px}
+    .links{display:none}
+    .hero-card{order:-1}
+  }
+  @media(max-width:560px){
+    .stats{grid-template-columns:1fr 1fr}
+    .trust{gap:16px}
+  }
+  @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="ribbon">Design preview prepared for Level 101 Hair Studio — not the live website</div>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">
+      <span class="mark">L</span>
+      <span>Level 101 Hair Studio</span>
+    </div>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="https://wa.me/12148369594" target="_blank" rel="noopener">Message on WhatsApp</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Salon / Hairdresser · Dallas</span>
+      <h1>A cut that actually suits you</h1>
+      <p>Precision cutting, colour and styling.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://wa.me/12148369594" target="_blank" rel="noopener">Message on WhatsApp</a>
+        <a class="btn ghost" href="#services">See what's offered</a>
+      </div>
+      <div class="trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Local business</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Straightforward pricing</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg> Easy to reach</div>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>Get in touch</h3>
+      <ul>
+        <li><span class='k'>Address</span><span>2928, Main Street, Dallas</span></li><li><span class='k'>Phone</span><a href='tel:+1 214-836-9594'>+1 214-836-9594</a></li><li><span class='k'>Email</span><a href='mailto:level101main@yahoo.com'>level101main@yahoo.com</a></li><li><span class='k'>Facebook</span><span>https://www.facebook.com/level101hairstudio/</span></li>
+      </ul>
+    </aside>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">What we do</span>
+      <h2>Services</h2>
+      <p>Clear, straightforward work — here's what Level 101 Hair Studio covers.</p>
+    </div>
+    <div class="grid"><article class="card">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18M5 8h14M7 21h10"/></svg></div>
+              <h3>Salon / Hairdresser services</h3><p>Everything handled by experienced staff.</p>
+            </article><article class="card">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
+              <h3>Consultation</h3><p>Talk to us first — no guesswork, no pressure.</p>
+            </article><article class="card">
+              <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+              <h3>Appointments</h3><p>Book a time that suits you.</p>
+            </article></div>
+  </div>
+</section>
+
+<section id="about" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap split">
+    <div class="about">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2>Level 101 Hair Studio</h2>
+      </div>
+      <p>Level 101 Hair Studio is a salon / hairdresser based in Dallas.
+         The focus is on doing the basics properly: clear communication, fair pricing and work
+         that stands up over time.</p>
+      <p>Precision cutting, colour and styling.</p>
+      <div class="stats">
+        <div class="stat"><b>Local</b><span>Based in Dallas</span></div>
+        <div class="stat"><b>Direct</b><span>Speak to the people doing the work</span></div>
+        <div class="stat"><b>Simple</b><span>Quotes before work starts</span></div>
+      </div>
+    </div>
+    <div id="contact">
+      <div class="panel">
+        <h3>Contact</h3>
+        <ul class="contact"><li><span class='k'>Address</span><span>2928, Main Street, Dallas</span></li><li><span class='k'>Phone</span><a href='tel:+1 214-836-9594'>+1 214-836-9594</a></li><li><span class='k'>Email</span><a href='mailto:level101main@yahoo.com'>level101main@yahoo.com</a></li><li><span class='k'>Facebook</span><span>https://www.facebook.com/level101hairstudio/</span></li></ul>
+        
+        <div style="margin-top:22px"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=32.7842639,-96.7811258" target="_blank" rel="noopener">Open in maps</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Why people stay</span>
+      <h2>How we work</h2>
+    </div>
+    <div class="qgrid">
+      <div class="quote">You deal with the people actually doing the work — not a call centre.<b>Direct contact</b></div>
+      <div class="quote">Prices and options explained before anything is agreed, so there are no surprises later.<b>No surprises</b></div>
+      <div class="quote">Appointments, questions and follow-ups handled without chasing — just ask.<b>Easy to reach</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Ready when you are</h2>
+    <p>Get in touch and we'll take it from there. No pressure, no obligation.</p>
+    <a class="btn" href="https://wa.me/12148369594" target="_blank" rel="noopener">Message on WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="brand" style="color:#fff;margin-bottom:10px">
+          <span class="mark" style="background:var(--p)">L</span>
+          <span>Level 101 Hair Studio</span>
+        </div>
+        <div>Dallas · 2928, Main Street, Dallas</div>
+      </div>
+      <div style="text-align:right">
+        <div><a href="tel:+1 214-836-9594">+1 214-836-9594</a></div>
+        <div><a href="mailto:level101main@yahoo.com">level101main@yahoo.com</a></div>
+      </div>
+    </div>
+    <div class="fine">
+      © Level 101 Hair Studio. This page is a design preview created as a proposal —
+      it is not the official website of this business, and details shown are taken from
+      publicly listed information.
+    </div>
+  </div>
+</footer>
+</body>
+</html>
